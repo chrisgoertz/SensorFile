@@ -20,7 +20,7 @@ public static class Utils
         double[] output = new double[newLength];
         double scale = (double)input.Length / newLength;
 
-        for (int i = 0; i < newlength; i++)
+        for (int i = 0; i < newLength; i++)
         {
             double start = i * scale;
             double end = (i + 1) * scale;
@@ -37,7 +37,7 @@ public static class Utils
             }
             output[i] = sum / count;
         }
-        return ouput;
+        return output;
 
     }
 }

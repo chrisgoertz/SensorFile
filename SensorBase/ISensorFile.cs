@@ -12,6 +12,8 @@ public interface ISensorFile
 {
     public void Open(string filePath);
     public int SensorCount();
+    public Signal Get(int index);
+    public Signal Get(string name);
 
 }
 
